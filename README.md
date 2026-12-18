@@ -32,6 +32,10 @@
 
 Engineering student at the **National Institute of Posts and Telecommunications (INPT)** , in Distributed Systems. I work on cloud platforms, CI/CD, and infrastructure automation.
 
+### Projects
+
+- [EventHub](https://github.com/aboubakertounli/EventHub) — public repository for the Cloud Application Development final project. The code is available here.
+
 ### Technologies
 
 <p align="center">
